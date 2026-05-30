@@ -1,6 +1,6 @@
 import React from "react";
 import Navbar from "./components/Navbar/Navbar";
-import DarkMode from "./components/Navbar/Darkmode";
+import DarkMode from "./components/Navbar/DarkMode";
 import Hero from "./components/Hero/Hero";
 import Products from "./components/Products/products";
 import TopProducts from "./components/TopProducts/TopProducts";
